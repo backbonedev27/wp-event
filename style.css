@@ -1,0 +1,109 @@
+/* ================================
+   Archive Event / Event Cards
+   ================================ */
+.event-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.event-card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.event-card img {
+  width: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+/* ================================
+   Single Event Page
+   ================================ */
+.event-detail-container {
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+}
+
+.event-detail-card {
+  max-width: 800px;
+  width: 100%;
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.event-title {
+  font-size: 28px;
+  margin-bottom: 15px;
+  color: #222;
+}
+
+.event-banner-detail {
+  width: 40%;
+  height: 40%;
+
+}
+
+
+.event-meta p {
+  margin: 8px 0;
+  font-size: 16px;
+}
+
+.event-description {
+  margin-top: 20px;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* ================================
+   Countdown
+   ================================ */
+.countdown-title {
+  margin-top: 25px;
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.countdown, #countdown {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.countdown .time-box, #countdown .time-box {
+  background: #f5f5f5;
+  padding: 15px 20px;
+  border-radius: 8px;
+  text-align: center;
+  min-width: 70px;
+}
+
+.countdown .time-box span, #countdown .time-box span {
+  display: block;
+  font-size: 22px;
+  font-weight: bold;
+  color: #e74c3c;
+}
+
+.countdown .time-box small, #countdown .time-box small {
+  font-size: 12px;
+  color: #555;
+}
+
+.expired {
+  text-align: center;
+  color: #27ae60;
+  font-weight: bold;
+  margin-top: 15px;
+}
